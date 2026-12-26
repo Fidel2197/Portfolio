@@ -8,11 +8,11 @@ A responsive personal portfolio built with HTML and CSS. It brings together my w
 - [View résumé](https://fidel-portfolio-eta.vercel.app/assets/fidel-anyanwu-resume.pdf)
 - [Repository](https://github.com/Fidel2197/Portfolio)
 
-![Portfolio homepage](assets/portfolio-home.png)
+![Fidel Anyanwu, full-stack developer](assets/portfolio-home.png)
 
 ## About
 
-My web applications, games, and university experience. Each project page has screenshots, implementation details, a live link, and source code. The site also includes my résumé and Linux certification.
+My web applications, games, and university experience. [FaultLab](https://fidel-portfolio-eta.vercel.app/faultlab.html) covers my capstone work in fault injection and recovery testing. Other project pages include demos, code and implementation notes. The site also includes my résumé and Linux certification.
 
 ## Features
 
@@ -56,4 +56,4 @@ Open `index.html` in a browser. No package installation or build step is require
 
 ## Author
 
-Built by Fidel Anyanwu, a Computer Science student at McNeese State University.
+Built by Fidel Anyanwu, a Computer Science graduate of McNeese State University.
